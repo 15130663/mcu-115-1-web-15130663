@@ -34,8 +34,10 @@ header {
     display: flex;
     gap: 1.5rem;
   }
+
   div.search {
     display: flex;
+    align-items: stretch;
     gap: 0;
   }
   input {
@@ -55,6 +57,11 @@ header {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+  }
+  .search input:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
   }
 
   .material-symbols-outlined {
